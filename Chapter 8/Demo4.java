@@ -71,27 +71,39 @@ public class Demo4 {
         // }
 
         // PRINTING PATTERNS USING BREAK
-        for(int i = 1; i <= 5; i++) {
-            for(int j = 1; j <= i; j++) {
-                System.out.print("* ");
+        // for(int i = 1; i <= 5; i++) {
+        //     for(int j = 1; j <= i; j++) {
+        //         System.out.print("* ");
 
-                if(j >= i) {
-                    break;
-                }
-            }
-            System.out.println();
-        }  
+        //         if(j >= i) {
+        //             break;
+        //         }
+        //     }
+        //     System.out.println();
+        // }  
         
         // PRINTING PATTERNS USING CONTINUE
-        for(int i = 1; i <= 5; i++) {
-            for(int j = 1; j <= i; j++) {
+        // for(int i = 1; i <= 5; i++) {
+        //     for(int j = 1; j <= i; j++) {
+        //         System.out.print("* ");
+
+        //         if(j >= i) {
+        //             continue;
+        //         }
+        //     }
+        //     System.out.println();
+        // }  
+        
+        // LABELS
+        outer: for(int i = 1; i <= 5; i++) {
+            inner: for(int j = 1; j <= i; j++) {
                 System.out.print("* ");
 
-                if(j >= i) {
-                    continue;
+                if(j >= 5) {
+                    break outer;
                 }
             }
             System.out.println();
-        }           
+        }         
     }
 }

@@ -61,13 +61,25 @@ public class Demo4 {
         // }
 
         // CONTINUE STATEMENT
-        for(int i = 1; i <= 10; i++) {
+        // for(int i = 1; i <= 10; i++) {
 
-            if(i % 2 == 0) {
-                continue;
+        //     if(i % 2 == 0) {
+        //         continue;
+        //     }
+
+        //     System.out.println(i);
+        // }
+
+        // PRINTING PATTERNS USING BREAK
+        for(int i = 1; i <= 5; i++) {
+            for(int j = 1; j <= i; j++) {
+                System.out.print("* ");
+
+                if(j >= i) {
+                    break;
+                }
             }
-
-            System.out.println(i);
-        }
+            System.out.println();
+        }        
     }
 }

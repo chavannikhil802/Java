@@ -2,14 +2,25 @@ public class Demo {
     public static void main(String[] args) {
         int[] rollNums = new int[3];
 
-        rollNums[0] = 101;
-        rollNums[1] = 102;
-        rollNums[2] = 103;
+        // rollNums[0] = 101;
+        // rollNums[1] = 102;
+        // rollNums[2] = 103;
 
-        System.out.println(rollNums[0]);
-        System.out.println(rollNums[1]);
-        System.out.println(rollNums[2]);
+        // System.out.println(rollNums[0]);
+        // System.out.println(rollNums[1]);
+        // System.out.println(rollNums[2]);
     
-        System.out.println(rollNums.length);
+        // System.out.println(rollNums.length);
+
+        int initialValue = 1000;
+
+        for(int i = 0; i < rollNums.length; i++) {
+            rollNums[i] = initialValue;
+            initialValue++;
+        }
+
+        for(int i = 0; i < rollNums.length; i++) {
+            System.out.println(rollNums[i]);
+        }
     }
 }

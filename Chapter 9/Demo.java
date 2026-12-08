@@ -1,0 +1,13 @@
+public class Demo {
+    public static void main(String[] args) {
+        int[] rollNums = new int[3];
+
+        rollNums[0] = 101;
+        rollNums[1] = 102;
+        rollNums[2] = 103;
+
+        System.out.println(rollNums[0]);
+        System.out.println(rollNums[1]);
+        System.out.println(rollNums[2]);
+    }
+}

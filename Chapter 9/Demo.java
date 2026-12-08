@@ -9,5 +9,7 @@ public class Demo {
         System.out.println(rollNums[0]);
         System.out.println(rollNums[1]);
         System.out.println(rollNums[2]);
+    
+        System.out.println(rollNums.length);
     }
 }

@@ -5,6 +5,8 @@ public class Demo3 {
         String firstName = "Nikhil";
         String lastName = "Chavan";
 
-        System.out.println(firstName +" "+ lastName);
+        String fullName = firstName +" "+ lastName;
+
+        System.out.println(fullName);
     }
 }

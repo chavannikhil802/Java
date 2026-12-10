@@ -46,10 +46,24 @@ public class Demo2 {
         // } 
         
         // DIFFERENT WAY OF DECLARING 1D ARRAY
-        int[] rollNums = {101, 102, 103, 104, 105};
+        // int[] rollNums = {101, 102, 103, 104, 105};
 
-        for(int i = 0; i < rollNums.length; i++) {
-            System.out.print(rollNums[i]+" ");
+        // for(int i = 0; i < rollNums.length; i++) {
+        //     System.out.print(rollNums[i]+" ");
+        // }
+
+        // DIFFERENT WAY TO DECLARE 2D ARRAY
+        int[][] marks = {
+            {50, 51, 52}, 
+            {53, 54, 55}, 
+            {56, 57, 58}
+        };
+
+        for(int row = 0; row < marks.length; row++) {
+            for(int col = 0; col < marks[row].length; col++) {
+                System.out.print(marks[row][col]+" ");
+            }
+            System.out.println();
         }
     }
 }

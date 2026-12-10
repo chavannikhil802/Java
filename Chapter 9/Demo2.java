@@ -37,5 +37,12 @@ public class Demo2 {
         marks[2][0] = 26;
         marks[2][1] = 27;
         marks[2][2] = 28;
+
+        for(int row = 0; row < marks.length; row++) {
+            for(int col = 0; col < marks[row].length; col++) {
+                System.out.print(marks[row][col]+" ");
+            }
+            System.out.println();
+        }        
     }
 }

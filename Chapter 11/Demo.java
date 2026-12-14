@@ -15,4 +15,9 @@ class Demo {
     static void sayHello(String name) {     // Number of parameters can be anything
         System.out.println("Hello "+name);
     } 
+
+    // NO INPUT, ONLY OUTPUT
+    static int getNumber() {
+        return 10;
+    }
 }

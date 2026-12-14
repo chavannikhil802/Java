@@ -3,7 +3,11 @@ class Demo {
         // FUNCTIONS IN JAVA
 
         greet();
+        
         sayHello("Nikhil");
+
+        int x = getNumber();
+        System.out.println(x);
     }
 
     // NO INPUT, NO OUTPUT

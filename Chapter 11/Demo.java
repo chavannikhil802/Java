@@ -2,7 +2,7 @@ class Demo {
     public static void main(String[] args) {
         // FUNCTIONS IN JAVA
 
-
+        greet();
     }
 
     // NO INPUT, NO OUTPUT

@@ -11,6 +11,8 @@ class Demo {
 
         // ANOTHER WAY TO PRINT getNumber()
         System.out.println(getNumber());
+
+        System.out.println(multiply(2,4));
     }
 
     // NO INPUT, NO OUTPUT

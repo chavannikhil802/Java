@@ -10,4 +10,9 @@ class Demo {
         System.out.println("Hello");
         return;     // return is optional
     }
+
+    // ONLY INPUT, NO OUTPUT
+    static void sayHello(String name) {     // Number of parameters can be anything
+        System.out.println("Hello "+name);
+    } 
 }

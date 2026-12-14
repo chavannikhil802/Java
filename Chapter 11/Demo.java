@@ -20,4 +20,9 @@ class Demo {
     static int getNumber() {
         return 10;
     }
+
+    // TAKES INPUT AND GIVES OUTPUT
+    static int multiply(int a, int b) {
+        return (a * b);
+    }
 }

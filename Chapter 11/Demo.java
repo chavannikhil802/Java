@@ -8,6 +8,9 @@ class Demo {
 
         int x = getNumber();
         System.out.println(x);
+
+        // ANOTHER WAY TO PRINT getNumber()
+        System.out.println(getNumber());
     }
 
     // NO INPUT, NO OUTPUT

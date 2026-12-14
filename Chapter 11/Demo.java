@@ -2,16 +2,20 @@ class Demo {
     public static void main(String[] args) {
         // FUNCTIONS IN JAVA
 
+        // CALLING greet() FUNCTION
         greet();
         
+        // CALLING sayHello() FUNCTION
         sayHello("Nikhil");
 
+        // CALLING getNumber() FUNCTION
         int x = getNumber();
         System.out.println(x);
 
         // ANOTHER WAY TO PRINT getNumber()
         System.out.println(getNumber());
 
+        // CALLING multiply() FUNCTION
         System.out.println(multiply(2,4));
     }
 

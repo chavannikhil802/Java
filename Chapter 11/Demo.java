@@ -2,7 +2,8 @@ class Demo {
     public static void main(String[] args) {
         // FUNCTIONS IN JAVA
 
-        greet();
+        // greet();
+        sayHello("Nikhil");
     }
 
     // NO INPUT, NO OUTPUT
